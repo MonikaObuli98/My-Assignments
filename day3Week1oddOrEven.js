@@ -1,19 +1,19 @@
-// declaring and initilizing a variable  with the value//
+// declaring and initializing a variable  with the value
 
-//let number = 20; if only one number is needed to check//
+//let number = 20; if only one number is needed to check
 
-//adding a function to check the condition//
+//adding a function to check the condition
 
-function isOddOrEven(number) {
+function printOddOrEven(number) {
 
     if (number % 2 === 0) {
-        console.log("Even", number);
+        console.log("Its Even", number);
 
     }
     else {
-        console.log("Odd", number);
+        console.log("Its Odd", number);
 
     }
 }
-isOddOrEven(20);
-isOddOrEven(15);
+ printOddOrEven(20);
+printOddOrEven(15);
